@@ -1,0 +1,24 @@
+# Core dependencies
+/vendor/
+/web/core/
+/web/modules/contrib/
+/web/themes/contrib/
+/web/sites/default/files/
+
+# Logs & temp
+*.log
+*.sql
+*.tar.gz
+
+# OS / editor junk
+.DS_Store
+.idea/
+.vscode/
+
+# Drupal settings secrets (optional but recommended)
+web/sites/*/settings*.php
+web/sites/*/services*.yml
+
+# Frontend build artifacts (if using SCSS tooling)
+node_modules/
+dist/
